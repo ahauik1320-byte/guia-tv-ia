@@ -40,10 +40,11 @@ def crear_pdf_bytes(texto_md: str) -> bytes:
 
     pdf.set_font("Helvetica", "", 11)
     for linea in texto_limpio.splitlines():
+        pdf.set_x(pdf.l_margin)
         if linea.strip() == "":
             pdf.ln(3)
         else:
-            pdf.multi_cell(0, 6, linea)
+            pdf.multi_cell(pdf.epw, 6, linea, new_x="LMARGIN", new_y="NEXT")
 
     return bytes(pdf.output())
 
