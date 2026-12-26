@@ -1,0 +1,60 @@
+{
+  "cine_y_series": [
+    { "nombre": "Cinecanal", "slug_gato": "cinecanal", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Cinelatino", "slug_gato": "cinelatino", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "Cinemax", "slug_gato": "cinemax_mexico", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Golden", "slug_gato": "golden", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Golden Edge", "slug_gato": "golden_edge", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Golden Premier", "slug_gato": "golden_premier", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "HBO", "slug_gato": "hbo", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "HBO 2", "slug_gato": "hbo_2", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "HBO Family", "slug_gato": "hbo_family_latinoamerica", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "HBO Mundi", "slug_gato": "hbo_mundi", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "HBO Plus", "slug_gato": "hbo_plus", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "HBO Pop", "slug_gato": "hbo_pop", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "HBO Signature", "slug_gato": "hbo_signature_latinoamerica", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "HBO Xtreme", "slug_gato": "hbo_xtreme", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Space", "slug_gato": "space", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Studio Universal", "slug_gato": "studio_universal", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "TCM", "slug_gato": "tcm", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "TNT", "slug_gato": "tnt", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "TNT Series", "slug_gato": "tnt_series", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Universal TV", "slug_gato": "universal_channel", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Warner Channel", "slug_gato": "warner_channel", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "AMC", "slug_gato": "amc_mexico", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "FX", "slug_gato": "fx", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Star Channel", "slug_gato": "star_channel_mexico", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Sony Channel", "slug_gato": "sony", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "AXN", "slug_gato": "axn", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "A&E", "slug_gato": "a_y_e_mexico", "offset_horas": -1, "idioma": "ES/EN" }
+  ],
+  "conocimiento_y_cultura": [
+    { "nombre": "Discovery Channel", "slug_gato": "discovery_channel_mexico", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Discovery Science", "slug_gato": "discovery_science_latinoamerica", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "History", "slug_gato": "history", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "History 2", "slug_gato": "h2", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "National Geographic", "slug_gato": "national_geographic_mexico", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "El Gourmet", "slug_gato": "elgourmet", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "Food Network", "slug_gato": "food_network_latinoamerica", "offset_horas": -1, "idioma": "ES/EN" },
+    { "nombre": "Canal Once", "slug_gato": "11_de_mexico", "offset_horas": -1, "idioma": "ES" }
+  ],
+  "deportes_clave": [
+    { "nombre": "ESPN MX", "slug_gato": "espn_mexico", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "ESPN 2 MX", "slug_gato": "espn_2", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "ESPN 3 MX", "slug_gato": "espn_3", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "Fox Sports MX", "slug_gato": "fox_sports_mexico", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "Fox Sports 2 MX", "slug_gato": "fox_sports_2_mexico", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "Fox Sports 3 MX", "slug_gato": "fox_sports_3_mexico", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "TUDN MX", "slug_gato": "tudn_mexico", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "TVC Deportes", "slug_gato": "tvc_deportes", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "Claro Sports", "slug_gato": "claro_sports", "offset_horas": -1, "idioma": "ES" }
+  ],
+  "abiertos_mx": [
+    { "nombre": "Azteca Uno", "slug_gato": "azteca_uno", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "Azteca 7", "slug_gato": "azteca_7", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "Las Estrellas", "slug_gato": "de_las_estrellas_mexico", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "Canal 5", "slug_gato": "5_mexico", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "Imagen TV", "slug_gato": "imagen_television_mexico", "offset_horas": -1, "idioma": "ES" },
+    { "nombre": "Foro TV", "slug_gato": "foro_tv", "offset_horas": -1, "idioma": "ES" }
+  ]
+}

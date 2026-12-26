@@ -1,0 +1,7 @@
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+*.html
+diagnostico.py
+buscar_slugs.py
+test_fox.py
